@@ -1,6 +1,7 @@
 # Focus
 
 シンプルなPomodoroタイマーです。HTMLファイル1つで動作し、JavaScriptはバニラJSを使用しています。
+[公式Webアプリ](https://focus-harack.pages.dev)
 
 ## 機能
 
